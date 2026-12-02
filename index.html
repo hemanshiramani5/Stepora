@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="STEPORA premium footwear collection.">
+    <title>STEPORA | Step Into Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <script src="js/header.js"></script>
+
+    <!-- HEADER -->
+    <!-- SEARCH -->
+    <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Search your favourite footwear...">
+        <button id="searchButton">Search</button>
+    </div>
+
+    <!-- HERO SLIDER -->
+    <main>
+        <section class="hero-slider">
+
+            <img id="heroImage" class="hero-image" src="images/b1.jpg" alt="STEPORA Footwear Collection">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <p class="hero-label" id="heroLabel">THE NEW COLLECTION</p>
+                <h1 id="heroTitle">Style That<br>Moves.</h1>
+
+                <p class="hero-description" id="heroDescription">
+                    Discover footwear designed for comfort,
+                    confidence and everyday elegance.
+                </p>
+
+                <a href="#products" class="hero-button">
+                    SHOP NOW <span>→</span>
+                </a>
+            </div>
+
+            <div class="slider-controls">
+                <button id="prevSlide" class="slider-arrow" aria-label="Previous banner">←</button>
+
+                <div class="slider-dots" id="sliderDots">
+                    <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+                    <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+                    <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+                </div>
+
+                <button id="nextSlide" class="slider-arrow" aria-label="Next banner">→</button>
+            </div>
+
+        </section>
+
+        <!-- FOOTWEAR CATEGORIES -->
+        <section class="category-section" aria-label="Shop footwear categories">
+            <div class="category-container">
+
+                <article class="category-card">
+                    <a href="#products">
+                        <div class="category-image">
+                            <img src="images/heels5.avif" alt="Daily wear sandals">
+                        </div>
+                        <div class="category-info">
+                            <h3>Daily Wear Sandals</h3>
+                            <span>→</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="category-card">
+                    <a href="#products">
+                        <div class="category-image">
+                            <img src="images/addids1.avif" alt="Comfort clogs">
+                        </div>
+                        <div class="category-info">
+                            <h3>Clogs</h3>
+                            <span>→</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="category-card">
+                    <a href="#products">
+                        <div class="category-image">
+                            <img src="images/puma3.avif" alt="Sports shoes">
+                        </div>
+                        <div class="category-info">
+                            <h3>Sports Shoes</h3>
+                            <span>→</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="category-card">
+                    <a href="#products">
+                        <div class="category-image">
+                            <img src="images/causal1.avif" alt="Slip-on shoes">
+                        </div>
+                        <div class="category-info">
+                            <h3>Slip-on Shoes</h3>
+                            <span>→</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="category-card">
+                    <a href="#products">
+                        <div class="category-image">
+                            <img src="images/heels.avif" alt="Women's heels">
+                        </div>
+                        <div class="category-info">
+                            <h3>Women's Heels</h3>
+                            <span>→</span>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ALL SHOES COLLECTION -->
+        <section class="products-section" id="products">
+
+            <div class="section-heading">
+                <p class="section-label">FIND YOUR PERFECT PAIR</p>
+                <h2>STEP INTO YOUR STYLE</h2>
+                <p>Discover footwear that makes every step special.</p>
+            </div>
+
+            <!-- CATEGORY FILTERS -->
+
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All Shoes</button>
+                <button class="filter-btn" data-category="men">Men</button>
+                <button class="filter-btn" data-category="women">Women</button>
+                <button class="filter-btn" data-category="sneakers">Sneakers</button>
+                <button class="filter-btn" data-category="sandals">Sandals</button>
+            </div>
+
+            <!-- PRODUCT CAROUSEL -->
+            <div class="product-carousel-wrapper">
+
+                <button class="product-arrow product-prev" id="productPrev" aria-label="Previous products">‹</button>
+
+                <div class="product-track" id="productTrack">
+
+                    <article class="product-card" data-category="men sneakers">
+                        <div class="product-image">
+                            <span class="product-badge">BESTSELLER</span>
+                            <img src="images/sneaker1.avif" alt="Red sports sneakers">
+                            <button class="wishlist-btn" data-id="shoe01"
+                                aria-label="Add red sneakers to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">MEN'S FOOTWEAR</p>
+                            <h3>Urban Red Sneakers</h3>
+                            <p class="product-price">₹1,499</p>
+                            <button class="add-cart" data-id="shoe01" data-name="Urban Red Sneakers"
+                                data-price="1499">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="women sandals">
+                        <div class="product-image">
+                            <span class="product-badge new-badge">NEW</span>
+                            <img src="images/heels4.avif" alt="Women's elegant sandals">
+                            <button class="wishlist-btn" aria-label="Add sandals to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">WOMEN'S FOOTWEAR</p>
+                            <h3>Elegant Classic Sandals</h3>
+                            <p class="product-price">₹1,199</p>
+                            <button class="add-cart" data-id="shoe02" data-name="Elegant Classic Sandals"
+                                data-price="1199">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="men sneakers">
+                        <div class="product-image">
+                            <img src="images/sneaker2.avif" alt="White casual sneakers">
+                            <button class="wishlist-btn" aria-label="Add white sneakers to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">MEN'S FOOTWEAR</p>
+                            <h3>Classic White Sneakers</h3>
+                            <p class="product-price">₹1,799</p>
+                            <button class="add-cart" data-id="shoe03" data-name="Classic White Sneakers"
+                                data-price="1799">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="women sandals">
+                        <div class="product-image">
+                            <span class="product-badge">POPULAR</span>
+                            <img src="images/heels.avif" alt="Women's fashionable heels">
+                            <button class="wishlist-btn" aria-label="Add heels to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">WOMEN'S FOOTWEAR</p>
+                            <h3>Premium Fashion Heels</h3>
+                            <p class="product-price">₹1,599</p>
+                            <button class="add-cart" data-id="shoe04" data-name="Premium Fashion Heels"
+                                data-price="1599">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="men">
+                        <div class="product-image">
+                            <img src="images/causal1.avif" alt="Men's casual footwear">
+                            <button class="wishlist-btn" aria-label="Add casual shoes to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">MEN'S FOOTWEAR</p>
+                            <h3>Everyday Casual Shoes</h3>
+                            <p class="product-price">₹1,299</p>
+                            <button class="add-cart" data-id="shoe05" data-name="Everyday Casual Shoes"
+                                data-price="1299">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="women">
+                        <div class="product-image">
+                            <img src="images/flat1.avif" alt="Women's footwear">
+                            <button class="wishlist-btn" aria-label="Add women's shoes to wishlist">♡</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">WOMEN'S FOOTWEAR</p>
+                            <h3>Everyday Comfort Flats</h3>
+                            <p class="product-price">₹999</p>
+                            <button class="add-cart" data-id="shoe06" data-name="Everyday Comfort Flats"
+                                data-price="999">ADD TO CART</button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <button class="product-arrow product-next" id="productNext" aria-label="Next products">›</button>
+            </div>
+
+            <div class="view-all">
+                <a href="pages/category.html">VIEW ALL PRODUCTS →</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTWEAR VIDEO SECTION -->
+    <section class="video-section" id="video-collection">
+
+        <div class="video-heading">
+            <p class="section-subtitle">A CLOSER LOOK</p>
+            <h2>WATCH OUR COLLECTION</h2>
+            <p>Discover the details, comfort and style of STEPORA.</p>
+        </div>
+
+        <div class="video-container">
+
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video autoplay muted loop playsinline controls preload="metadata">
+                        <source src="assets/videos/shoes-video-1.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-info">
+
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video autoplay muted loop playsinline controls preload="metadata">
+                        <source src="assets/videos/shoes-video-2.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-info">
+
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="video-wrapper">
+                    <video autoplay muted loop playsinline controls preload="metadata">
+                        <source src="assets/videos/shoes-video-3.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-info">
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <script src="script.js" defer></script>
+    <script src="js/footer.js"></script>
+    <script src="js/enhancements.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders | STEPORA</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/orders.css">
+</head>
+
+<body>
+<script src="../js/header.js"></script>
+
+<!-- HEADER -->
+<!-- SEARCH -->
+    <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Search your favourite footwear...">
+        <button id="searchButton">Search</button>
+    </div>
+
+    <!-- MY ORDERS -->
+    <main class="orders-page">
+
+        <div class="orders-heading">
+            <p class="orders-label">YOUR ACCOUNT</p>
+            <h1>My <span>Orders</span></h1>
+            <p>All your STEPORA purchases in one place.</p>
+        </div>
+
+        <div class="orders-layout">
+
+            <aside class="orders-sidebar">
+                <div class="orders-avatar" id="ordersAvatar">U</div>
+                <h3 id="ordersUserName">User</h3>
+                <p id="ordersUserEmail">user@email.com</p>
+
+                <nav class="orders-menu">
+                    <a href="profile.html">My Profile</a>
+                    <a href="my-orders.html" class="active">My Orders</a>
+                    <a href="wishlist.html">My Wishlist</a>
+                    <a href="../index.html">Continue Shopping</a>
+                </nav>
+            </aside>
+
+            <section class="orders-content">
+
+                <div class="orders-content-heading">
+                    <div>
+                        <h2>Order History</h2>
+                        <p>Check your purchases and delivery status.</p>
+                    </div>
+                    <span id="orderCount">0 Orders</span>
+                </div>
+
+                <!-- EMPTY STATE -->
+                <div class="empty-orders" id="emptyOrders" hidden>
+                    <div class="empty-orders-icon">♧</div>
+                    <h2>No Orders Yet!</h2>
+                    <p>
+                        You haven't placed any orders.
+                        Find your perfect pair and make your first purchase.
+                    </p>
+                    <a href="../index.html#products">START SHOPPING</a>
+                </div>
+
+                <!-- ORDERS WILL APPEAR HERE -->
+                <div class="orders-list" id="ordersList"></div>
+
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    
+
+    <script src="../script.js" defer></script>
+    <script src="../js/orders.js" defer></script>
+
+<script src="../js/footer.js"></script><script src="../js/enhancements.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Wishlist | STEPORA</title>
+
+    <!-- Main website CSS -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Wishlist CSS -->
+    <link rel="stylesheet" href="../css/wishlist.css">
+
+    <!-- Google Fonts -->
+</head>
+
+<body>
+    <script src="../js/header.js"></script>
+    <!-- =========================
+         WISHLIST MAIN
+    ========================== -->
+
+    <main class="wishlist-page">
+
+        <div class="wishlist-heading">
+
+            <div class="wishlist-breadcrumb">
+                <a href="../index.html">Home</a>
+                <span>/</span>
+                <span>Wishlist</span>
+            </div>
+
+            <h1>My Wishlist</h1>
+
+            <p>Your favourite styles, all in one place.</p>
+
+        </div>
+
+
+        <!-- Wishlist Products -->
+
+        <section class="wishlist-content">
+
+            <div id="wishlistItems" class="wishlist-grid">
+                <!-- Products loaded through wishlist.js -->
+            </div>
+
+
+            <!-- Empty Wishlist -->
+
+            <div id="emptyWishlist" class="empty-wishlist" hidden>
+
+                <div class="empty-heart">♡</div>
+
+                <h2>Your wishlist is empty</h2>
+
+                <p>
+                    You haven't saved any favourite products yet.
+                    Explore our collection and find your perfect pair.
+                </p>
+
+                <a href="../index.html" class="continue-shopping">
+                    CONTINUE SHOPPING
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recently Viewed -->
+
+        <section class="recently-viewed">
+
+            <h2>Recently Viewed</h2>
+
+            <p>
+                Discover more styles and find the perfect pair
+                for every occasion.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    
+    <!-- Wishlist JavaScript -->
+    <script src="../script.js" defer></script>
+    <script src="../js/wishlist.js" defer></script>
+
+    <script src="../js/footer.js"></script>
+    <script src="../js/enhancements.js"></script>
+</body>
+
+</html>

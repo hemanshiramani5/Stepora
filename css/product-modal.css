@@ -1,0 +1,165 @@
+/* STEPORA modal product detail and mobile layout */
+.sp-modal[hidden] {
+    display: none !important
+}
+
+.sp-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(20, 15, 12, .72);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    overflow: auto
+}
+
+.sp-modal-box {
+    background: #fff;
+    color: #30241f;
+    border-radius: 16px;
+    max-width: 950px;
+    width: 100%;
+    max-height: 92vh;
+    overflow: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 26px;
+    position: relative
+}
+
+.sp-close {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    border: 0;
+    background: #eee;
+    border-radius: 50%;
+    font-size: 26px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer
+}
+
+.sp-main {
+    width: 100%;
+    height: 390px;
+    object-fit: contain;
+    background: #f7f4f1;
+    border-radius: 12px
+}
+
+.sp-thumbs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 10px
+}
+
+.sp-thumb {
+    border: 1px solid #ddd;
+    background: #fff;
+    padding: 3px;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+.sp-thumb img {
+    width: 70px;
+    height: 65px;
+    object-fit: contain
+}
+
+.sp-info {
+    padding: 18px 5px
+}
+
+.sp-brand {
+    letter-spacing: 2px;
+    color: #8b3546;
+    font-size: 12px
+}
+
+.sp-desc {
+    line-height: 1.6
+}
+
+.sp-price {
+    font-size: 24px;
+    font-weight: bold
+}
+
+.sp-sizes {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 12px 0
+}
+
+.sp-sizes button {
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    background: #fff;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+.sp-sizes button.selected {
+    background: #462719;
+    color: white
+}
+
+.sp-qty {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin: 18px 0
+}
+
+.sp-qty button {
+    width: 35px;
+    height: 35px;
+    cursor: pointer
+}
+
+.sp-add {
+    width: 100%;
+    padding: 14px;
+    background: #462719;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer
+}
+
+.sp-msg {
+    min-height: 24px;
+    color: #39754a
+}
+
+.sp-info label {
+    font-weight: bold
+}
+
+@media(max-width:700px) {
+    .sp-modal-box {
+        grid-template-columns: 1fr;
+        padding: 16px;
+        gap: 10px
+    }
+
+    .sp-main {
+        height: 260px
+    }
+
+    .sp-info {
+        padding: 4px
+    }
+
+    .sp-thumb img {
+        width: 55px;
+        height: 50px
+    }
+}

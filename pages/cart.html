@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your STEPORA shopping cart.">
+    <title>Shopping Cart | STEPORA</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/cart.css">
+</head>
+
+<body>
+    <script src="../js/header.js"></script>
+
+    <!-- HEADER: SAME AS HOMEPAGE -->
+    <!-- SEARCH -->
+    <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Search your favourite footwear...">
+        <button id="searchButton">Search</button>
+    </div>
+
+    <!-- CART PAGE -->
+    <main class="cart-page">
+
+        <div class="cart-heading">
+            <p class="cart-eyebrow">YOUR STEPORA SELECTION</p>
+            <h1>Shopping Cart</h1>
+            <p>Review your favourite pairs before checkout.</p>
+        </div>
+
+        <div class="cart-layout">
+
+            <!-- CART PRODUCTS -->
+            <section class="cart-items-section">
+                <div class="cart-section-heading">
+                    <h2>Your Items</h2>
+                    <span id="cartItemCount">0 items</span>
+                </div>
+
+                <div id="cartItems">
+                    <!-- Cart products are added here using cart.js -->
+                </div>
+
+                <div class="empty-cart" id="emptyCart" hidden>
+                    <div class="empty-cart-icon">♡</div>
+                    <h2>Your cart is waiting</h2>
+                    <p>Looks like you haven't added anything yet.</p>
+                    <a href="../index.html#products" class="continue-shopping">
+                        EXPLORE COLLECTION
+                    </a>
+                </div>
+
+                <a href="../index.html#products" class="back-shopping">
+                    ← Continue Shopping
+                </a>
+            </section>
+
+            <!-- ORDER SUMMARY -->
+            <aside class="cart-summary">
+                <h2>Order Summary</h2>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <strong id="cartSubtotal">₹0</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Shipping</span>
+                    <strong id="cartShipping">FREE</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Discount</span>
+                    <strong id="cartDiscount">₹0</strong>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <strong id="cartTotal">₹0</strong>
+                </div>
+
+                <p class="shipping-note">
+                    <span>✓</span> Free shipping on your order
+                </p>
+
+                <button type="button" class="checkout-btn" id="checkoutBtn">
+                    PROCEED TO CHECKOUT <span>→</span>
+                </button>
+
+                <p class="secure-note">Secure checkout · Easy returns</p>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- FOOTER: SAME AS HOMEPAGE -->
+     
+    <script src="../script.js" defer></script>
+    <script src="../js/cart.js" defer></script>
+
+    <script src="../js/footer.js"></script>
+    <script src="../js/enhancements.js"></script>
+</body>
+
+</html>

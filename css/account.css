@@ -1,0 +1,252 @@
+
+/* =====================================
+   STEPORA ACCOUNT PAGE
+   Existing HTML class names only
+===================================== */
+
+.account-page {
+    min-height: 100vh;
+    background: #f8f5f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    font-family: 'DM Sans', Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.account-container {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+/* INTRO SECTION */
+
+.account-intro {
+    margin-bottom: 28px;
+    text-align: left;
+}
+
+.account-eyebrow {
+    color: #873b4e;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.account-intro h1 {
+    color: #382820;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+.account-intro p {
+    color: #82766e;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.guest-link {
+    display: inline-block;
+    color: #873b4e;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.guest-link:hover {
+    color: #382820;
+    text-decoration: underline;
+}
+
+/* ACCOUNT CARD */
+
+.account-card {
+    width: 100%;
+    background: #ffffff;
+    padding: 38px 44px;
+    border: 1px solid #eee5dc;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px rgba(51, 37, 31, 0.07);
+    box-sizing: border-box;
+}
+
+/* LOGIN / REGISTER TABS */
+
+.account-tabs {
+    display: flex;
+    gap: 28px;
+    border-bottom: 1px solid #eee5dc;
+    margin-bottom: 25px;
+}
+
+.account-tab {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 0 0 12px;
+    color: #82766e;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.account-tab.active {
+    color: #873b4e;
+    border-bottom-color: #873b4e;
+}
+
+/* FORM HEADING */
+
+.account-card h2 {
+    color: #382820;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 27px;
+    margin: 0 0 8px;
+}
+
+.account-card form p {
+    color: #82766e;
+    font-size: 13px;
+    margin: 0 0 22px;
+}
+
+/* FORM LABELS */
+
+.account-card form label {
+    display: block;
+    color: #51443d;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0 0 8px;
+}
+
+/* FORM INPUTS */
+
+.account-card form input {
+    display: block;
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    margin: 0 0 18px;
+    border: 1px solid #e5ddd5;
+    border-radius: 3px;
+    background: #fff;
+    outline: none;
+    color: #382820;
+    font-family: inherit;
+    font-size: 13px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.account-card form input:focus {
+    border-color: #873b4e;
+    box-shadow: 0 0 0 3px rgba(135, 59, 78, 0.08);
+}
+
+.account-card form input::placeholder {
+    color: #a69b92;
+}
+
+/* SUBMIT BUTTON */
+
+.account-submit {
+    display: block;
+    width: 100%;
+    height: 48px;
+    margin-top: 8px;
+    background: #873b4e;
+    border: 1px solid #873b4e;
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.account-submit:hover {
+    background: #382820;
+    border-color: #382820;
+}
+
+/* SWITCH LOGIN / REGISTER */
+
+.switch-text {
+    color: #82766e;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 28px;
+    padding-top: 5px;
+}
+
+.switch-text button,
+.switch-text a {
+    background: transparent;
+    border: none;
+    padding: 0;
+    color: #873b4e;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.switch-text button:hover,
+.switch-text a:hover {
+    color: #382820;
+    text-decoration: underline;
+}
+
+
+/* MESSAGE */
+
+.form-message {
+    color: #873b4e;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 14px;
+    line-height: 1.5;
+}
+
+/* HIDDEN FORMS */
+
+#loginForm[hidden],
+#registerForm[hidden] {
+    display: none !important;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .account-page {
+        padding: 35px 16px;
+    }
+
+    .account-container {
+        max-width: 100%;
+    }
+
+    .account-intro h1 {
+        font-size: 29px;
+    }
+
+    .account-card {
+        padding: 28px 22px;
+    }
+
+    .account-card h2 {
+        font-size: 24px;
+    }
+}

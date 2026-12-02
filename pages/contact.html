@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | STEPORA</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/contact.css">
+</head>
+
+<body>
+
+    <script src="../js/header.js"></script>
+
+    <main class="contact-page">
+
+        <!-- Contact Hero -->
+        <section class="contact-hero">
+            <p class="contact-eyebrow">WE'RE HERE TO HELP</p>
+
+            <h1>Get in Touch</h1>
+
+            <p>
+                Have a question about an order, a product, or your
+                STEPORA experience? Send us a message and our team
+                will be happy to help.
+            </p>
+        </section>
+
+        <!-- Contact Layout -->
+        <section class="contact-layout">
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+
+                <p class="contact-kicker">CONTACT STEPORA</p>
+
+                <h2>Let's talk about it.</h2>
+
+                <p class="contact-info-copy">
+                    We're here to make your shopping experience
+                    smooth and comfortable.
+                </p>
+
+                <div class="contact-info-item">
+                    <span class="contact-info-icon">✉</span>
+
+                    <div>
+                        <h3>Email support</h3>
+                        <p>Send your question using the contact form.</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <span class="contact-info-icon">◷</span>
+
+                    <div>
+                        <h3>Support hours</h3>
+                        <p>Monday – Saturday</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <span class="contact-info-icon">♡</span>
+
+                    <div>
+                        <h3>Customer care</h3>
+                        <p>
+                            We're happy to help with orders,
+                            sizes, and products.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-card">
+
+                <h2>Send us a message</h2>
+
+                <p class="contact-form-intro">
+                    Fill in the details below and we'll be in touch.
+                </p>
+
+                <form id="contactForm" novalidate>
+
+                    <!-- Name and Email -->
+                    <div class="contact-field-row">
+
+                        <div class="contact-field">
+                            <label for="contactName">Your name</label>
+
+                            <input
+                                id="contactName"
+                                name="name"
+                                type="text"
+                                placeholder="Enter your name"
+                                minlength="2"
+                                maxlength="50"
+                                pattern="[A-Za-z ]+"
+                                title="Enter a valid name using letters and spaces"
+                                required
+                            >
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="contactEmail">Email address</label>
+
+                            <input
+                                id="contactEmail"
+                                name="email"
+                                type="email"
+                                placeholder="Enter your email"
+                                maxlength="100"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+                    <!-- Subject -->
+                    <div class="contact-field">
+
+                        <label for="contactSubject">Subject</label>
+
+                        <select
+                            id="contactSubject"
+                            name="subject"
+                            required
+                        >
+                            <option value="">Select a subject</option>
+                            <option value="Order enquiry">Order enquiry</option>
+                            <option value="Product information">Product information</option>
+                            <option value="Size and fit">Size and fit</option>
+                            <option value="Return or exchange">Return or exchange</option>
+                            <option value="Other">Other</option>
+                        </select>
+
+                    </div>
+
+                    <!-- Message -->
+                    <div class="contact-field">
+
+                        <label for="contactMessage">Message</label>
+
+                        <textarea
+                            id="contactMessage"
+                            name="message"
+                            rows="6"
+                            minlength="10"
+                            maxlength="1000"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button class="contact-submit" type="submit">
+                        SEND MESSAGE <span>→</span>
+                    </button>
+
+                    <!-- Validation and Success Message -->
+                    <p
+                        class="contact-form-status"
+                        id="contactFormStatus"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <script src="../js/footer.js"></script>
+
+    <!-- Contact JavaScript -->
+    <script src="../js/contact.js"></script>
+
+</body>
+</html>
